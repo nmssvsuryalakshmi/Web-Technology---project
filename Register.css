@@ -1,0 +1,60 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(../Details/assets/food.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#formContianer{
+    height: 700px;
+    width: 500px;
+    /* border: 2px solid black; */
+    margin-left: 800px;
+    margin-top: 200px;
+    padding-left: 40px;
+    padding-top: 20px;
+    display: flex;
+    /* align-items: center; */
+    /* justify-content: space-evenly; */
+    flex-direction: column;
+    gap: 20px;
+    box-shadow: 1px 1px 10px pink;
+    background-image: url(../Cart/assets/cart\ food.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 20px;
+}
+label{
+    font-size: 20px;
+}
+input{
+    height: 40px;
+    width: 350px;
+    font-size: 18px;
+    border-radius: 5px;
+}
+#btn{
+    height: 40px;
+    width: 200px;
+    background-color: blue;
+    border: none;
+    color: white;
+    border-radius: 10px
+}
+#Jungkook{
+     margin-left: 100px;
+     display: flex;
+     flex-direction: column;
+     gap: 5px;
+}
+p{
+    color:green;
+}
+#jin{
+    margin-left: 50px;
+    padding-left: 20px;
+    font-size: 20px;
+}

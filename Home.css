@@ -1,0 +1,109 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+} 
+nav{
+    height: 100px;
+    width: 100%;
+    /* border: 2px solid black; */
+    display: flex;
+    background-color: white;
+}
+#logo{
+    flex-basis: 20%;
+    /* background-color: pink; */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+#profile{
+    height: 60px;
+    width: 60px;
+    border-radius: 50px;
+}
+#details{
+    flex-basis: 30%;
+    /* background-color: blue; */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+#searchbar{
+    flex-basis: 25%;
+    /* background-color: aqua; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+input{
+    height: 40px;
+    width: 400px;
+    border-radius: 10px;
+    outline-style: none;
+    border: 2px solid green;
+    font-size: 18px;
+}
+#cart{
+    flex-basis: 25%;
+    /* background-color: yellow; */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+a{
+    text-decoration: none;
+    color: black;
+    font-size: 28px;
+    font-style: italic;
+}
+#recipeContianer{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-top: 30px;
+    margin-left: 80px;
+}
+#content{
+    height: 520px;
+    width: 500px;
+    background-color: white;
+    gap: 22px;
+    padding-top: 10px;
+    padding-left: 10px;
+    border-radius: 20px;
+    box-shadow: 5px 5px 5px gray;
+}
+img{
+    height: 400px;
+    width: 480px;
+    border-radius: 30px;
+}
+h1{
+    font-style: italic;
+}
+#mk{
+    display: flex;
+    justify-content: space-evenly;
+}
+h2{
+    font-style: oblique;
+    color: rgb(30, 10, 180);
+}
+h3{
+    color: red;
+}
+button{
+    height: 30px;
+    width: 100px;
+    background-color: rgb(29, 188, 29);
+    color: white;
+    font-style: oblique;
+    margin-left: 350px;
+    border: none;
+    border-radius: 20px;
+    box-shadow: 2px 2px 2px black;
+}

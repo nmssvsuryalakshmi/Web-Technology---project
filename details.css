@@ -1,0 +1,97 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(./assets/food.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#recipeDetails{
+    height: 900px;
+    width: 1000px;
+    /* border: 2px solid black; */
+    margin-top: 100px;
+    margin-left: 600px;
+    background-color: white;
+    box-shadow: 5px 5px 5px gray;
+    border-radius: 50px;
+}
+#mk{
+    height:700px;
+    width: 1000px;
+    display: flex;
+    justify-content: space-between;
+}
+#mk2{
+  height: 700px;
+  width: 500px;
+  /* border: 2px solid red; */
+  padding-top: 100px;
+}
+h2{
+    margin-top: 10px;
+    color: red;
+}
+b{
+    color: blue;
+}
+p{
+    color: rgb(63, 61, 61);
+}
+h3{
+    color: maroon;
+    margin-top: 10px;
+}
+#img{
+    height: 700px;
+    width: 500px;
+    /* border: 2px solid green; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+img{
+    height: 500px;
+    width: 400px;
+    border-radius: 30px;
+}
+#buttons{
+    height: 50px;
+    width: 100%;
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+#bts{
+    height: 40px;
+    width: 130px;
+    border: none;
+    background-color: green;
+    color: white;
+    font-style: oblique;
+    border-radius: 20px;
+    box-shadow: 2px 2px 2px black;
+}
+#btn{
+    height: 40px;
+    width: 130px;
+    border: none;
+    background-color: red;
+    color: white;
+    font-style: oblique;
+    border-radius: 20px;
+    box-shadow: 2px 2px 2px black;
+}
+#reviwe{
+    height: 200px;
+    width: 100%;
+    /* border: 2px solid red; */
+    padding-left: 40px;
+}
+h4{
+    margin-top: 10px;
+    font-size: 28px;
+}

@@ -1,0 +1,67 @@
+*{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        body{
+            background-image: url(../Cart/assets/cart\ food.webp);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        #contianer{
+            height: 500px;
+            width: 500px;
+            /* border: 2px solid black; */
+            margin-top: 300px;
+            margin-left: 800px;
+            box-shadow: 6px 6px 10px black;
+            padding-top: 20px;
+            background-image: url(../Details/assets/food.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        h1{
+            margin-top: 10px;
+            margin-left: 150px;
+            font-size: 45px;
+            color: white;
+        }
+        #formContianer{
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+        label{
+            font-size: 28px;
+            color: white;
+        }
+        input{
+            height:50px;
+            width: 400px;
+            font-size: 20px;
+        }
+        button{
+            height: 40px;
+            width: 300px;
+            background-color: blue;
+            color: white;
+            font-size: 18px;
+            margin-top: 20px;
+            margin-left: 80px;
+            border-radius: 10px;
+            border: none;
+        }
+        a{
+            color: pink;
+        }
+        b{
+            color: rgb(7, 7, 221);
+        }
+        p{
+            font-size: 20px;
+            padding-left: 80px;
+            margin-top: 5px;
+            color: white;
+        }
+        #jk{
+            color: whitesmoke;
+        }
